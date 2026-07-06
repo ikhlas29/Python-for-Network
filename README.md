@@ -37,3 +37,24 @@
 
 - `paramiko`
 - `netmiko`
+
+
+## Capstone Project
+### Network Device Automation Audit System
+
+As a final project, students develop a Python-based automation tool that connects to multiple Cisco IOS devices using **Netmiko** and performs basic security audits.
+
+**Features:**
+- Connect to devices via SSH.
+- Check if **Telnet** is enabled.
+- Verify **HTTP server** status.
+- Detect default **SNMP community strings** (`public`/`private`).
+- Generate a timestamped audit report (`Audit_Report_YYYY-MM-DD.txt`).
+
+**Skills Demonstrated:**
+- Python scripting
+- Network automation
+- SSH connectivity
+- CLI command execution
+- Exception handling
+- Report generation
